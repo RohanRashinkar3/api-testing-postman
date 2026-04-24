@@ -1,2 +1,11 @@
-# api-testing-postman
-Postman collection demonstrating API testing on public and mock APIs, including request execution (GET, POST, PUT, DELETE) and validation of status codes and response data.
+# API Testing – Postman
+
+This repository contains Postman collections created for API testing practice.
+
+## Key Activities:
+- Executed GET, POST, PUT, DELETE requests
+- Validated response status codes and data
+- Tested APIs using public and mock endpoints
+
+## Tools Used:
+- Postman
